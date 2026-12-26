@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Beautiful Mother ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec, #fff5e6);
+    color: #63364a;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(255,255,255,0.8);
+    box-shadow: 0 3px 15px #e9b9c8;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #d63384;
+}
+
+nav a {
+    text-decoration: none;
+    color: #8b3d60;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+/* Hero section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.heart {
+    font-size: 90px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    color: #c2185b;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 650px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 32px;
+    background: linear-gradient(45deg, #e91e63, #ff80ab);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #e8a2bc;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #d8759d;
+}
+
+/* Sections */
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 38px;
+    color: #c2185b;
+    margin-bottom: 25px;
+}
+
+.message {
+    max-width: 850px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 2;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(180,80,120,0.12);
+}
+
+/* Love cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(180,80,120,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card span {
+    font-size: 45px;
+}
+
+.card h3 {
+    color: #d63384;
+    margin: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* Surprise */
+#surprise {
+    display: none;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 20px;
+    font-size: 21px;
+    line-height: 1.8;
+    color: #c2185b;
+    animation: appear 1s;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Footer */
+footer {
+    background: #9c315e;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+}
+
+/* Floating hearts */
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: floatUp 6s linear forwards;
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:600px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .message {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">❤️ My Mother</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#love">Love</a>
+        <a href="#message">Message</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero" id="home">
+
+    <div class="heart">❤️</div>
+
+    <h1>My World's Best Mother</h1>
+
+    <p>
+        Mom, you are my first teacher,
+        my greatest blessing, my strength
+        and my forever happiness.
+        I am lucky to be your child.
+    </p>
+
+    <button class="btn" onclick="showSurprise()">
+        Click For Your Surprise ❤️
+    </button>
+
+    <div id="surprise">
+        🌹 Dear Mom 🌹
+        <br><br>
+        No words can describe how much I love you.
+        Your sacrifices, your care and your unconditional
+        love make my life beautiful.
+        <br><br>
+        I may not say it every day, but you are
+        the most precious person in my life.
+        <br><br>
+        I LOVE YOU MOM! ❤️
+    </div>
+</div>
+
+<!-- Love section -->
+<section id="love">
+    <h2 class="section-title">Why You Are Special ❤️</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <span>🌹</span>
+            <h3>Your Love</h3>
+            <p>Your love makes every difficult day easier.</p>
+        </div>
+
+        <div class="card">
+            <span>🤗</span>
+            <h3>Your Care</h3>
+            <p>Your care is the most beautiful gift of my life.</p>
+        </div>
+
+        <div class="card">
+            <span>🙏</span>
+            <h3>Your Blessings</h3>
+            <p>Your blessings give me strength to achieve my dreams.</p>
+        </div>
+
+        <div class="card">
+            <span>💖</span>
+            <h3>Your Smile</h3>
+            <p>Your smile is my biggest happiness.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Message -->
+<section id="message">
+    <h2 class="section-title">A Special Message For You 💕</h2>
+
+    <div class="message">
+        Dear Mom,
+
+        <br><br>
+
+        Thank you for everything you have done for me.
+        Thank you for your endless sacrifices, patience
+        and support.
+
+        <br><br>
+
+        You are my home, my happiness and my biggest
+        inspiration. I pray that God gives you a long,
+        healthy and happy life.
+
+        <br><br>
+
+        Whatever I become in life, your love will
+        always be my greatest achievement.
+
+        <br><br>
+
+        <strong>Forever Your Loving Child ❤️</strong>
+    </div>
+</section>
+
+<footer>
+    <h2>❤️ I Love You Mom ❤️</h2>
+    <p>Made with endless love and respect.</p>
+    <p>My Mother, My World, My Everything 🌹</p>
+    <p>© 2026 | Dedicated to My Beautiful Mother</p>
+</footer>
+
+<script>
+function showSurprise() {
+    const box = document.getElementById("surprise");
+
+    if (box.style.display === "block") {
+        box.style.display = "none";
+    } else {
+        box.style.display = "block";
+        box.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+    }
+}
+
+// Floating hearts animation
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 900);
+</script>
+
+</body>
+</html>
